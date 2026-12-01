@@ -1,0 +1,4 @@
+# Connect scan and the Linux sniffer use only the standard library.
+# Scapy is needed for the SYN scan, and for sniffing on Windows/macOS.
+scapy>=2.5
+pytest>=8
